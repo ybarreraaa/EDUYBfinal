@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caperucita Roja - Lenguaje y Comunicación 4° Básico</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Forest Elements -->
+    <div id="forest-bg-container"></div>
+    <div id="forest-bg-1" class="decorative-forest-element"></div>
+    <div id="forest-bg-2" class="decorative-forest-element"></div>
+
+    <div id="app" class="glass-panel">
+        
+        <!-- ================= LOGIN VIEW ================= -->
+        <section id="view-login" class="app-view active">
+            <header class="app-header">
+                <div class="logo-container">
+                    <svg viewBox="0 0 100 100" class="logo-icon">
+                        <circle cx="50" cy="50" r="42" fill="none" stroke="#ff4d4d" stroke-width="2.5" stroke-dasharray="6,4" />
+                        <!-- Red Hood cap shape -->
+                        <path d="M 50,20 C 30,20 25,45 25,60 C 25,75 35,75 50,75 C 65,75 75,75 75,60 C 75,45 70,20 50,20 Z" fill="#ff3333" />
+                        <path d="M 50,25 C 38,25 32,42 32,55 C 32,65 40,68 50,68 C 60,68 68,65 68,55 C 68,42 62,25 50,25 Z" fill="#ffe0bd" />
+                        <!-- Face elements -->
+                        <circle cx="43" cy="48" r="2.5" fill="#333" />
+                        <circle cx="57" cy="48" r="2.5" fill="#333" />
+                        <path d="M 45,56 Q 50,60 55,56" fill="none" stroke="#ff3333" stroke-width="2" stroke-linecap="round" />
+                        <!-- Cap ribbon -->
+                        <path d="M 45,67 Q 50,72 55,67 L 58,82 L 42,82 Z" fill="#cc0000" />
+                    </svg>
+                    <h1>Caperucita Roja</h1>
+                    <p class="subtitle">Aventura de Lenguaje y Comunicación - 4° Básico</p>
+                </div>
+            </header>
+            
+            <div class="login-card">
+                <h2>¡Hola, Pequeño Aventurero!</h2>
+                <p>Escribe tu nombre y elige el personaje que te acompañará a cruzar el gran bosque.</p>
+                
+                <div class="form-group">
+                    <label for="input-name">¿Cómo te llamas?</label>
+                    <input type="text" id="input-name" placeholder="Tu nombre aquí..." autocomplete="off" maxlength="15">
+                    <span class="error-msg" id="login-error">¡Por favor escribe tu nombre!</span>
+                </div>
+                
+                <div class="avatar-selection">
+                    <label>Elige tu avatar:</label>
+                    <div class="avatar-grid">
+                        <div class="avatar-option selected" data-avatar="caperucita">
+                            <div class="avatar-img-container caperucita-color">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="#ffb3b3" opacity="0.3"/>
+                                    <path d="M 50,22 C 35,22 30,42 30,55 C 30,68 38,70 50,70 C 62,70 70,68 70,55 C 70,42 65,22 50,22 Z" fill="#ff3333" />
+                                    <path d="M 50,27 C 40,27 35,40 35,51 C 35,60 42,63 50,63 C 58,63 65,60 65,51 C 65,40 60,27 50,27 Z" fill="#ffe0bd"/>
+                                    <circle cx="44" cy="45" r="2.5" fill="#222"/>
+                                    <circle cx="56" cy="45" r="2.5" fill="#222"/>
+                                    <path d="M 46,52 Q 50,56 54,52" fill="none" stroke="#e05050" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M 45,63 L 55,63 L 50,67 Z" fill="#cc0000" />
+                                </svg>
+                            </div>
+                            <span>Caperucita</span>
+                        </div>
+                        
+                        <div class="avatar-option" data-avatar="lobo">
+                            <div class="avatar-img-container lobo-color">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="#cbd5e1" opacity="0.3"/>
+                                    <!-- Wolf Ears -->
+                                    <path d="M 28,32 L 40,48 L 22,52 Z" fill="#555a60"/>
+                                    <path d="M 72,32 L 60,48 L 78,52 Z" fill="#555a60"/>
+                                    <!-- Head -->
+                                    <polygon points="50,80 20,48 80,48" fill="#6c757d"/>
+                                    <polygon points="50,80 32,48 68,48" fill="#f8f9fa"/>
+                                    <!-- Face -->
+                                    <circle cx="38" cy="52" r="3" fill="#ffe066"/>
+                                    <circle cx="38" cy="52" r="1.5" fill="#000"/>
+                                    <circle cx="62" cy="52" r="3" fill="#ffe066"/>
+                                    <circle cx="62" cy="52" r="1.5" fill="#000"/>
+                                    <polygon points="46,70 54,70 50,77" fill="#111"/>
+                                </svg>
+                            </div>
+                            <span>Lobo Feroz</span>
+                        </div>
+                        
+                        <div class="avatar-option" data-avatar="abuelita">
+                            <div class="avatar-img-container abuelita-color">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="#e8daef" opacity="0.3"/>
+                                    <!-- Hair Bun -->
+                                    <circle cx="50" cy="22" r="12" fill="#d5dbdb"/>
+                                    <!-- Face -->
+                                    <circle cx="50" cy="48" r="22" fill="#ffd5b5"/>
+                                    <!-- Hair fringe -->
+                                    <path d="M 28,48 Q 50,32 72,48" fill="none" stroke="#d5dbdb" stroke-width="8" stroke-linecap="round"/>
+                                    <!-- Glasses -->
+                                    <circle cx="42" cy="46" r="6" fill="none" stroke="#7d3c98" stroke-width="2.5"/>
+                                    <circle cx="58" cy="46" r="6" fill="none" stroke="#7d3c98" stroke-width="2.5"/>
+                                    <line x1="48" y1="46" x2="52" y2="46" stroke="#7d3c98" stroke-width="2.5"/>
+                                    <circle cx="42" cy="46" r="1.5" fill="#000"/>
+                                    <circle cx="58" cy="46" r="1.5" fill="#000"/>
+                                    <path d="M 46,57 Q 50,61 54,57" fill="none" stroke="#e05050" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span>Abuelita</span>
+                        </div>
+
+                        <div class="avatar-option" data-avatar="lenador">
+                            <div class="avatar-img-container lenador-color">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="45" fill="#d4efdf" opacity="0.3"/>
+                                    <!-- Cap -->
+                                    <path d="M 26,45 C 26,20 74,20 74,45 Z" fill="#1e8449"/>
+                                    <!-- Face -->
+                                    <circle cx="50" cy="52" r="18" fill="#ffe0bd"/>
+                                    <circle cx="43" cy="48" r="2.5" fill="#333"/>
+                                    <circle cx="57" cy="48" r="2.5" fill="#333"/>
+                                    <!-- Beard -->
+                                    <path d="M 32,54 Q 50,75 68,54 L 68,64 Q 50,82 32,64 Z" fill="#873600"/>
+                                    <path d="M 45,58 Q 50,62 55,58" fill="none" stroke="#e05050" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                            <span>Leñador</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button id="btn-login-start" class="btn-primary pulse-glow">
+                    ¡Cruzar el Bosque! 🌳
+                </button>
+            </div>
+        </section>
+
+        <!-- ================= LEARNING VIEW (LECTURA) ================= -->
+        <section id="view-learning" class="app-view">
+            <div class="view-header">
+                <button class="btn-back" id="btn-logout-from-read">🚪 Salir</button>
+                <div class="user-badge">
+                    <span id="user-display-name">Aventurero</span>
+                    <div id="user-display-avatar" class="avatar-small"></div>
+                </div>
+            </div>
+
+            <div class="learning-container">
+                <div class="story-book">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #196f3d 0%, #114b29 100%);">
+                        <h2>Caperucita Roja</h2>
+                        <p class="chapter-info">El Encuentro en el Bosque (Adaptación)</p>
+                    </div>
+                    
+                    <div class="book-pages">
+                        <div class="audio-controls">
+                            <button id="btn-play" class="btn-audio-control" style="background:#27ae60" title="Reproducir">▶️ Leer en voz alta</button>
+                            <button id="btn-pause" class="btn-audio-control hidden" style="background:#27ae60" title="Pausar">⏸️ Pausar</button>
+                            <button id="btn-stop" class="btn-audio-control hidden" style="background:#c0392b" title="Detener">⏹️ Detener</button>
+                            
+                            <div class="speed-selector">
+                                <span>Velocidad:</span>
+                                <button id="btn-speed-slow" class="btn-speed">🐢 Lento</button>
+                                <button id="btn-speed-normal" class="btn-speed active">👤 Normal</button>
+                                <button id="btn-speed-fast" class="btn-speed">🐇 Rápido</button>
+                            </div>
+                        </div>
+
+                        <div class="text-content-scroll" id="text-reader-container">
+                            <!-- Injected dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="learning-footer">
+                    <p class="instruction-bubble">💡 Escucha el cuento con atención. ¡Al terminar, se desbloquearán las 5 misiones del bosque!</p>
+                    <button id="btn-goto-games" class="btn-primary locked" style="background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%); box-shadow: 0 6px 20px rgba(39, 174, 96, 0.3);" disabled>
+                        ¡Ir a los Juegos! 🎮
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GAMES MENU & GAMEPLAY VIEW ================= -->
+        <section id="view-games" class="app-view">
+            <div class="view-header">
+                <div class="score-badge" style="background: linear-gradient(135deg, #27ae60 0%, #2ec4b6 100%);">
+                    Estrellas: <span id="current-stars">⭐ 0</span>
+                </div>
+                <div class="user-badge">
+                    <span id="game-display-name">Aventurero</span>
+                    <div id="game-display-avatar" class="avatar-small"></div>
+                </div>
+            </div>
+
+            <!-- Main Games Menu -->
+            <div id="games-menu" class="games-menu-container">
+                <h2>Misiones del Bosque Encantado</h2>
+                <p>Ayuda a Caperucita Roja a cruzar el bosque de manera segura resolviendo las 5 misiones educativas.</p>
+                
+                <div class="game-cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+                    <!-- Game 1 -->
+                    <div class="game-card" id="card-game-1">
+                        <div class="game-card-icon">🌸</div>
+                        <h3>Misión 1: Camino de Flores</h3>
+                        <p>Une cada término importante de la historia con su significado correcto.</p>
+                        <div class="game-status-badge" id="status-g1">Pendiente</div>
+                        <button class="btn-game-play" onclick="app.startGame(1)">¡Jugar! 🎯</button>
+                    </div>
+
+                    <!-- Game 2 -->
+                    <div class="game-card" id="card-game-2">
+                        <div class="game-card-icon">🐺</div>
+                        <h3>Misión 2: Cuidado con el Lobo</h3>
+                        <p>Responde Verdadero o Falso sobre el texto para despistar al Lobo Feroz.</p>
+                        <div class="game-status-badge" id="status-g2">Pendiente</div>
+                        <button class="btn-game-play" onclick="app.startGame(2)">¡Jugar! 🎯</button>
+                    </div>
+
+                    <!-- Game 3 -->
+                    <div class="game-card" id="card-game-3">
+                        <div class="game-card-icon">🧺</div>
+                        <h3>Misión 3: Cesta de la Abuelita</h3>
+                        <p>Clasifica las palabras en sustantivos, adjetivos y verbos para preparar la comida.</p>
+                        <div class="game-status-badge" id="status-g3">Pendiente</div>
+                        <button class="btn-game-play" onclick="app.startGame(3)">¡Jugar! 🎯</button>
+                    </div>
+
+                    <!-- Game 4 -->
+                    <div class="game-card" id="card-game-4">
+                        <div class="game-card-icon">💬</div>
+                        <h3>Misión 4: ¿Quién lo dijo?</h3>
+                        <p>Asocia cada frase famosa del cuento con el personaje que la dijo.</p>
+                        <div class="game-status-badge" id="status-g4">Pendiente</div>
+                        <button class="btn-game-play" onclick="app.startGame(4)">¡Jugar! 🎯</button>
+                    </div>
+
+                    <!-- Game 5 -->
+                    <div class="game-card" id="card-game-5">
+                        <div class="game-card-icon">📖</div>
+                        <h3>Misión 5: Ordena el Cuento</h3>
+                        <p>Ordena cronológicamente los acontecimientos más importantes del relato.</p>
+                        <div class="game-status-badge" id="status-g5">Pendiente</div>
+                        <button class="btn-game-play" onclick="app.startGame(5)">¡Jugar! 🎯</button>
+                    </div>
+                </div>
+
+                <div class="menu-actions">
+                    <button id="btn-finish-adventure" class="btn-secondary locked" style="background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);" disabled>
+                        Ver mis Resultados 🏆
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Game Gameplay Container -->
+            <div id="game-sandbox" class="game-sandbox-container hidden">
+                <button class="btn-back-menu" id="btn-quit-game">↩️ Volver al Bosque</button>
+                <div id="game-arena">
+                    <!-- Dynamic game content loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= END / RESULTS VIEW ================= -->
+        <section id="view-end" class="app-view">
+            <div class="celebration-container">
+                <div class="trophy-wrapper">
+                    <div class="big-star" style="filter: drop-shadow(0 0 25px rgba(255,80,80,0.6));">🍎</div>
+                </div>
+                
+                <h1 class="gradient-text" style="background: linear-gradient(45deg, #ff4d4d, #27ae60, #ffd700);">¡Llegamos a Casa de la Abuela!</h1>
+                <p class="congrats-text">
+                    ¡Felicidades, <strong id="end-user-name">Aventurero</strong>! Has completado con éxito las 5 misiones y Caperucita Roja está a salvo.
+                </p>
+
+                <div class="results-card">
+                    <h3>Tu Puntuación Final</h3>
+                    <div class="stars-visual-row" id="end-stars-row">
+                        <!-- Stars generated dynamically -->
+                    </div>
+                    <p class="final-score-text">Obtuviste <strong id="end-points-display">0</strong> de 500 puntos totales.</p>
+                    <p id="end-feedback-message">¡Eres un experto lector del bosque!</p>
+                </div>
+
+                <div class="end-actions" style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <button id="btn-restart-app" class="btn-primary" style="background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%); margin: 0;">
+                        Jugar de Nuevo 🔄
+                    </button>
+                    <a href="todo.html" class="btn-secondary" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none; background: linear-gradient(135deg, #3498db 0%, #2980b9 100%); box-shadow: 0 6px 20px rgba(52, 152, 219, 0.3); margin: 0;">
+                        Ver Todo 📋
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Toast UI feedback -->
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
